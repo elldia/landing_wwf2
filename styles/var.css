@@ -32,6 +32,8 @@
     --icon-md:14px;
     --icon-lg:24px;
     --icon-xl:48px;
+    /* 모서리 */
+    --radius-xs:20px;
 
 
 }/* e:root */
