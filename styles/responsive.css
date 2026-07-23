@@ -6,9 +6,7 @@
 /* 기존(이전 규칙)과 동일한 디자인 모습은 작성하지 않으면 자동으로 유지된다. */
 @media screen and (min-width:760px){/* 760이상일때(태블릿모습시작) */
     /* 선택자 {속성:값; 속성:값;} */
-    #wrap {
-        min-height:1080px;
-    }
+    #wrap {min-height:1080px;}
     #wrap .intro {}
     #wrap .intro::after {}
     #wrap .intro .container {height:706px;}
@@ -17,9 +15,7 @@
         left:60px; top:48px;
     }
     #wrap .intro .container .logo img {}
-    #wrap .intro .container .title {
-        font-size:var(--t-font-size-lg);
-    }
+    #wrap .intro .container .title {font-size:var(--t-font-size-lg);}
     #wrap .intro .container .btn_g {
         gap:0; 
         position:static;
@@ -27,19 +23,6 @@
         (포지션 기능 살리고 싶을때, z-index, left, top 등 옵션 사용필요) */
         /* absolute 해제목적의 변경값 -> static(포지션 기능 해제(위 옵션불가)) */
         bottom:0;
-    }
-    #wrap .intro .container .btn_g a {
-        padding:0; border-radius:0;
-    }
-    #wrap .intro .container .btn_g a::after {
-        width:8px; height:16px;
-    }
-    #wrap .intro .container .btn_g .sponser_btn {
-        padding:12px 40px; border-radius:24px;
-    }
-    #wrap .intro .container .btn_g .sponser_qna_btn {
-        padding:4px 16px; border-radius:20px;
-        position:absolute; right:60px; bottom:64px;
     }
     /* -----------------------------------------2행 퀴즈(태블릿 시작) */
     #wrap .quiz {padding:60px 60px;}
@@ -71,6 +54,13 @@
     #wrap .quiz .container .quiz_status .situation dd em {}
     #wrap .quiz .container .quiz_status .update {}
     /* -----------------------------------------2행 퀴즈(태블릿 종료) */
+    /* -----------------------------------------3행 비디오 */
+    #wrap .video_bg {}
+    #wrap .video_bg .container {gap:16px; padding:120px 60px;}
+    #wrap .video_bg .container h1 {font-size:var(--t-font-size-lg);}
+    /* -----------------------------------------4행 50감소 */
+    #wrap .reduction_bg .container h1 {flex-flow:row nowrap;}
+    #wrap .reduction_bg .container em {margin-left:10px;}
 }/* e:min760 */
 /* ----------------------------태블릿->데스크탑 */
 @media screen and (min-width:1120px){/* 1120이상일때 */
@@ -84,20 +74,9 @@
     #wrap .intro .container .btn_g {}
     #wrap .intro .container .btn_g a {}
     #wrap .intro .container .btn_g a::after {}
-    #wrap .intro .container .btn_g .sponser_btn::after {width:14px; height:28px;}
-    #wrap .intro .container .btn_g .sponser_qna_btn::after {width:8px; height:16px;}
-    #wrap .intro .container .btn_g .sponser_btn {
-        padding:12px 40px; border-radius:30px;
-    }
-    #wrap .intro .container .btn_g .sponser_qna_btn {
-        padding:4px 18px; border-radius:30px; right:0;
-    }
     /* -----------------------------------------2행 퀴즈-데스크탑 시작 */
     #wrap .quiz {}
-    #wrap .quiz .container {/* 가로너비(고정)+가운데정렬 */
-        width:var(--width-desktop);
-        margin:var(--spacing-auto);
-    }
+    #wrap .quiz .container {/* 가로너비(고정)+가운데정렬 */width:var(--width-desktop);margin:var(--spacing-auto);}
     /* ---------------------------------------2행 2-1 퀴즈 */
     #wrap .quiz .container #quiz_frm {}
     #wrap .quiz .container #quiz_frm > * {}

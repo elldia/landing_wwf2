@@ -11,6 +11,7 @@
     /* 글자크기 */
     --m-font-size-base:1rem;/* 내용 */
     --m-font-size-sm:0.875rem;/* 버튼 */
+    --m-font-size-md:1.25rem;/* 보조제목 */
     --m-font-size-lg:2.125rem;/* 제목 */
     --t-font-size-base:1.25rem;
     --t-font-size-sm:1rem;
@@ -39,6 +40,42 @@
 }/* e:root */
 
 /* 공통 디자인 Class */
+/* ----------------공통 후원/질문버튼(모바일) */
+.sponser_btn,
+.sponser_qna_btn {
+    background-color:var(--color-primary);
+    color:var(--color-light);
+    padding:4px 16px; border-radius:20px;
+    display:flex;
+}
+.sponser_btn::after,
+.sponser_qna_btn::after {
+    /* 화살표 SVG 연결 */
+    background-image:url(../images/arrow.svg);
+    background-size:100%;
+    filter:invert(1);
+    content:''; display:block; width:6px; height:12px;
+}
+/* ----------------공통 후원/질문버튼(태블릿) */
+@media screen and (min-width:760px){
+    .sponser_btn, .sponser_qna_btn {padding:0; border-radius:0;}
+    .sponser_btn::after, .sponser_qna_btn::after {width:8px; height:16px;}
+    .sponser_btn {padding:12px 40px; border-radius:24px;}
+    .sponser_qna_btn {
+        padding:4px 16px; border-radius:20px;
+        position:absolute; right:60px; bottom:64px;
+    }
+}/* e:min760 */
+/* ----------------공통 후원/질문버튼(데스크탑) */
+@media screen and (min-width:1120px){
+    .sponser_btn::after {width:14px; height:28px;}
+    .sponser_qna_btn::after {width:8px; height:16px;}
+    .sponser_btn {padding:12px 40px; border-radius:30px;}
+    .sponser_qna_btn {padding:4px 18px; border-radius:30px; right:0;}
+}/* e:min1120 */
+
+
+
 .flex-row-center {
     display:flex; flex-flow:row nowrap;
     justify-content: center; align-items:center;
